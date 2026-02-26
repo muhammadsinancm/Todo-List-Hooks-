@@ -1,0 +1,111 @@
+.eventHandle {
+  margin-top: -25px;
+  margin-left: 184px;
+}
+
+.inputHead {
+  width: 30px;
+}
+
+.saveDisplay {
+  margin-left: 23cm;
+  width: 342px;
+  height: 200px;
+  background-color: #2d266e;
+}
+.main {
+  padding-left: 50px;
+  background-color: #2d266e;
+  width: 1301px;
+  height: 633px;
+}
+/* .button {
+  float: right;
+  margin-top: -4cm;
+  color: black;
+} */
+/* .box {
+ 
+   justify-content: flex-end;
+  align-items: center;
+  margin-left: 260px; 
+} */
+.Display {
+  display: inline-block;
+  position: relative;
+  padding: 22px 24px;
+  background-color: #0100ff3d;
+
+  border-radius: 30px;
+  box-sizing: border-box;
+  max-width: 26vw;
+  word-wrap: break-word;
+  /* white-space: pre-wrap; */
+  font-family: "Montserrat", sans-serif;
+  color: cyan;
+  margin-right: -100px;
+}
+.delete {
+  margin-left: 264px;
+  margin-bottom: -6px;
+  width: 80px;
+  height: 80px;
+}
+
+/* .secondHead {
+  display: flex;
+  justify-content: flex-start;
+  padding: 20px;
+} */
+.Display .time {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.Display .text {
+  font-size: 36px;
+  line-height: 1;
+  font-weight: 700;
+}
+/* .secondHead.right {
+  justify-content: flex-end;
+} */
+
+.checkBox {
+  position: relative;
+  z-index: 3;
+}
+.Display {
+  position: relative;
+  z-index: 2;
+}
+.list {
+  background-color: #4b5e5e;
+  color: black;
+  width: fit-content;
+  margin: auto;
+  position: absolute;
+  top: 26%;
+  left: 26%;
+  border: 23px;
+  border-radius: 20px;
+  width: auto;
+  height: auto;
+}
+.input {
+  margin-left: 60px;
+  width: 10cm;
+  height: 30px;
+  box-sizing: border-box;
+  padding-top: 8px;
+  line-height: 20px;
+  overflow-y: auto;
+  color: white;
+    border-radius: 20px;
+    background-color: #3c36af21;
+    border: 1px solid #3b3385;
+    outline: none;
+}

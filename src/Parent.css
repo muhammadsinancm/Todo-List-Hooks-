@@ -1,0 +1,30 @@
+.div {
+    margin-left: 15cm;
+    font-size: 30px;
+    font-weight: 1000;
+    color: blueviolet;
+}
+.open {
+    visibility: visible;
+}
+.close {
+    visibility: hidden;
+}
+.label {
+    color: chartreuse;
+     position: relative;
+     cursor: pointer;;
+    
+}
+.div2 {
+     margin-left: 25cm;
+    font-size: 30px;
+    font-weight: 1000;
+    color: blueviolet;
+}
+.label2 {
+     margin-left: 25cm;
+    font-size: 30px;
+    font-weight: 1000;
+    color: blueviolet;
+}

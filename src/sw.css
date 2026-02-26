@@ -1,0 +1,25 @@
+.head {
+  background-color: white;
+  width: 623px;
+  height: 316px;
+  margin-top: 27px;
+}
+.second {
+  width: 6cm;
+  height: 65px;
+  background-color: blueviolet;
+  margin-left: 60px;
+  width: 10cm;
+  margin-top: 17px;
+}
+.thred {
+  width: 6cm;
+  height: 65px;
+  background-color: rgb(19, 179, 91);
+  margin-left: -60px;
+  margin-top: 30px;
+}
+.c {
+  background-color: rgb(40, 219, 16);
+  color: rgb(13, 120, 170);
+}
